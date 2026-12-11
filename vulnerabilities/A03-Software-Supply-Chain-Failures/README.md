@@ -305,13 +305,13 @@ Project 'JuiceShopLab' has the following vulnerable packages
 
 ## 10. Доказательства
 
-- [ ] `evidence/osv-report.txt` - полный отчёт `osv-scanner`.
-- [ ] `evidence/package-lock.json` - полученный манифест поставки.
-- [ ] `images/ftp-listing.png` - листинг каталога со служебными файлами.
-- [ ] `images/extension-filter-error.png` - ответ фильтра на прямой запрос.
-- [ ] `images/bypass-success.png` - успешное получение манифеста.
-- [ ] `images/scan-summary.png` - сводка сканера.
-- [ ] `images/challenge-solved.png` - подтверждение выполнения задания.
+- [полный отчёт `osv-scanner`](./evidence/osv-report.txt)
+- [полученный манифест поставки](./evidence/package-lock.json)
+- [листинг каталога со служебными файлами](./images/ftp-listing.png)
+- [ответ фильтра на прямой запрос](./images/extension-filter-error.png)
+- [успешное получение манифеста](./images/bypass-success.png)
+- [сводка сканера](./images/scan-summary.png)
+- [подтверждение выполнения задания](./images/challenge-solved.png)
 
 ---
 
